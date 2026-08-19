@@ -1,0 +1,57 @@
+{
+  "vesta_instability": {
+    "id": "vesta_instability",
+    "name": "Vesta Instability",
+    "description": "The city's main power infrastructure is becoming unstable",
+    "category": "critical",
+    "discovered_at_hour": 0
+  },
+  "sector_14_excess": {
+    "id": "sector_14_excess",
+    "name": "Sector 14 Excess Energy",
+    "description": "Sector 14 receives 12 units of energy but consumes only 8.4",
+    "category": "anomaly",
+    "discovered_at_hour": 1,
+    "requires_facts": []
+  },
+  "ferrox_dependency": {
+    "id": "ferrox_dependency",
+    "name": "Veyra Depends on Ferrox",
+    "description": "Ferrox manufactures critical components that Vesta needs",
+    "category": "structural",
+    "discovered_at_hour": 1,
+    "requires_facts": ["sector_14_excess"]
+  },
+  "microcortes_detected": {
+    "id": "microcortes_detected",
+    "name": "Microcortes in Power Supply",
+    "description": "Power supply has brief fluctuations (microcortes) that cause equipment to shut down",
+    "category": "anomaly",
+    "discovered_at_hour": 2,
+    "requires_facts": []
+  },
+  "lines_of_continuity": {
+    "id": "lines_of_continuity",
+    "name": "Lines of Continuity",
+    "description": "Secret energy distribution lines that were supposed to be disabled but are still active",
+    "category": "secret",
+    "discovered_at_hour": 5,
+    "requires_facts": ["vesta_instability"]
+  },
+  "pacto_original": {
+    "id": "pacto_original",
+    "name": "The Original Pacto",
+    "description": "The agreement made 38 years ago that created the current political structure",
+    "category": "historical",
+    "discovered_at_hour": 3,
+    "requires_facts": []
+  },
+  "game_started": {
+    "id": "game_started",
+    "name": "Game Started",
+    "description": "Player has begun the game",
+    "category": "meta",
+    "discovered_at_hour": 0,
+    "requires_facts": []
+  }
+}

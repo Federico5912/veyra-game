@@ -1,0 +1,52 @@
+{
+  "tomas": {
+    "id": "tomas",
+    "name": "Tomás Varen",
+    "age": 60,
+    "role": "Senior Technician",
+    "location": "Vesta Maintenance",
+    "description": "An experienced technician who knows Vesta's systems intimately",
+    "initial_trust": 0.2,
+    "traits": ["pragmatic", "experienced", "wary"]
+  },
+  "elia": {
+    "id": "elia",
+    "name": "Elia Maren",
+    "age": 34,
+    "role": "Labor Delegate & Technician",
+    "location": "Sector 12 Factory",
+    "description": "A worker representative who understands both technical and human problems",
+    "initial_trust": 0.0,
+    "traits": ["careful", "protective", "principled"]
+  },
+  "adrian": {
+    "id": "adrian",
+    "name": "Adrián Vale",
+    "age": 47,
+    "role": "CEO of Ferrox",
+    "location": "Ferrox Industrial Complex",
+    "description": "CEO of a critical manufacturing company facing existential pressure",
+    "initial_trust": 0.0,
+    "traits": ["pragmatic", "stressed", "strategic"]
+  },
+  "mara": {
+    "id": "mara",
+    "name": "Mara Orsen",
+    "age": 46,
+    "role": "Commander, Guardia de Continuidad",
+    "location": "Military Headquarters",
+    "description": "Military commander tasked with maintaining order during crisis",
+    "initial_trust": 0.1,
+    "traits": ["competent", "duty-bound", "careful"]
+  },
+  "leandro": {
+    "id": "leandro",
+    "name": "Leandro Vael",
+    "age": 76,
+    "role": "Retired Architect of the Pacto",
+    "location": "Veyra Media District",
+    "description": "An elder statesman who helped create the current political system",
+    "initial_trust": 0.3,
+    "traits": ["historical", "connected", "pragmatic"]
+  }
+}

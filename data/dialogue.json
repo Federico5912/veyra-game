@@ -1,0 +1,98 @@
+{
+  "placeholder": {
+    "speaker": "system",
+    "text": "Dialogue system initialized. Data loading...",
+    "options": []
+  },
+  "hour_0_train_start": {
+    "speaker": "narrator",
+    "text": "The train pulls into Veyra. You see the city for the first time: towering structures suspended between massive cliff walls. Above, white buildings and bridges. Below, factories and smoke.",
+    "options": [
+      {
+        "text": "Look out the window",
+        "leads_to": "hour_0_train_window"
+      },
+      {
+        "text": "Ignore the view",
+        "leads_to": "hour_0_train_ignore"
+      }
+    ]
+  },
+  "hour_0_train_window": {
+    "speaker": "passenger_1",
+    "text": "When I was a kid, you could see the whole gorge lit up from down here. The lights went all the way to the mountains.",
+    "options": [
+      {
+        "text": "What changed?",
+        "leads_to": "hour_0_train_passenger_response"
+      },
+      {
+        "text": "Say nothing",
+        "leads_to": "hour_0_train_exit"
+      }
+    ]
+  },
+  "hour_0_train_passenger_response": {
+    "speaker": "passenger_2",
+    "text": "We started burning energy like there would never be a shortage. Now there is.",
+    "effects": {
+      "discover_facts": ["vesta_instability"]
+    },
+    "options": [
+      {
+        "text": "Exit the train",
+        "leads_to": "hour_0_arrival"
+      }
+    ]
+  },
+  "hour_0_train_ignore": {
+    "speaker": "narrator",
+    "text": "You ignore the view and pull out your belongings. A new city. A new job. A new beginning.",
+    "options": [
+      {
+        "text": "Exit the train",
+        "leads_to": "hour_0_arrival"
+      }
+    ]
+  },
+  "hour_0_train_exit": {
+    "speaker": "narrator",
+    "text": "You stay silent. The conversation around you continues. Soon the train begins to slow.",
+    "options": [
+      {
+        "text": "Exit the train",
+        "leads_to": "hour_0_arrival"
+      }
+    ]
+  },
+  "hour_0_arrival": {
+    "speaker": "narrator",
+    "text": "You step onto the platform. The air is cold. Somewhere in the distance, you hear machinery rumbling. This is Veyra.",
+    "options": []
+  },
+  "hour_0_meet_tomas": {
+    "speaker": "tomas",
+    "text": "You must be the new auxiliary. I'm Tomás Varen. Don't expect much—this job is mostly paperwork and walking.",
+    "options": [
+      {
+        "text": "I'm ready to work",
+        "leads_to": "hour_0_meet_tomas_response",
+        "effects": {
+          "relationship_changes": { "tomas": 0.1 }
+        }
+      },
+      {
+        "text": "Just get me to the job",
+        "leads_to": "hour_0_meet_tomas_response",
+        "effects": {
+          "relationship_changes": { "tomas": -0.05 }
+        }
+      }
+    ]
+  },
+  "hour_0_meet_tomas_response": {
+    "speaker": "tomas",
+    "text": "Right. Let's go then. I'll show you the station.",
+    "options": []
+  }
+}

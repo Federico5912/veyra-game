@@ -1,0 +1,33 @@
+{
+  "report_anomaly_discovered": {
+    "id": "report_anomaly_discovered",
+    "triggered_by": "decision_report_anomaly",
+    "delay_hours": 2,
+    "mechanical_effect": "ATV begins investigating Sector 14",
+    "narrative_message": "ATV begins investigating the anomaly you reported",
+    "relationship_changes": {
+      "elia": 0.05
+    },
+    "facts_discovered": []
+  },
+  "report_normal_conclusion": {
+    "id": "report_normal_conclusion",
+    "triggered_by": "decision_report_normal",
+    "delay_hours": 4,
+    "mechanical_effect": "No investigation",
+    "narrative_message": "ATV marks the issue as resolved",
+    "relationship_changes": {},
+    "facts_discovered": []
+  },
+  "encounter_line_of_continuity": {
+    "id": "encounter_line_of_continuity",
+    "triggered_by": "inspection_deep_investigation",
+    "delay_hours": 1,
+    "mechanical_effect": "Line of Continuity discovered in Sector 8",
+    "narrative_message": "While investigating, you discover an ancient energy line that shouldn't be active",
+    "relationship_changes": {
+      "tomas": -0.2
+    },
+    "facts_discovered": ["lines_of_continuity"]
+  }
+}

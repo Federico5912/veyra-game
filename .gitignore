@@ -1,0 +1,35 @@
+# Godot 4.x specific ignores
+.godot/
+*.translation
+*.mo
+
+# C# / Mono
+.mono/
+data_*/
+mono_crash.*.json
+
+# Builds
+bin/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# User-local files
+user://
+*.user
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
